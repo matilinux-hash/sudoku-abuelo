@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sudoku para el abuelo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <p class="eyebrow">Sudoku offline</p>
+      <h1>Sudoku para el abuelo</h1>
+      <p class="intro">Abre esta pagina, elige dificultad y juega sin instalar nada ni usar internet.</p>
+    </header>
+
+    <section class="panel controls" aria-label="Controles del juego">
+      <label class="difficulty-picker" for="difficulty">
+        <span>Dificultad</span>
+        <select id="difficulty">
+          <option value="easy">Facil</option>
+          <option value="medium" selected>Media</option>
+          <option value="hard">Dificil</option>
+        </select>
+      </label>
+
+      <div class="buttons">
+        <button id="new-game" type="button">Nuevo sudoku</button>
+        <button id="check-board" type="button">Comprobar</button>
+        <button id="reset-board" type="button">Reiniciar</button>
+      </div>
+    </section>
+
+    <section class="game-layout">
+      <section class="panel board-panel" aria-label="Tablero de sudoku">
+        <div id="status" class="status" role="status" aria-live="polite"></div>
+        <div id="board" class="board" role="grid" aria-label="Cuadricula de sudoku"></div>
+      </section>
+
+      <aside class="panel keypad-panel" aria-label="Teclado numerico">
+        <h2>Numeros</h2>
+        <p class="aside-text">Haz clic en una casilla vacia y luego en un numero. El boton Borrar limpia la casilla.</p>
+        <div id="keypad" class="keypad"></div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
